@@ -1,0 +1,135 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+}
+
+:root {
+  --radius: 0.625rem;
+  /* TIAA White */
+  --background: #FFFFFF;
+  /* TIAA Navy #041459 */
+  --foreground: #041459;
+  --card: #FFFFFF;
+  --card-foreground: #041459;
+  --popover: #FFFFFF;
+  --popover-foreground: #041459;
+  /* TIAA Blue #305AF3 */
+  --primary: #305AF3;
+  --primary-foreground: #FFFFFF;
+  /* Light blue tint */
+  --secondary: #F0F3FE;
+  --secondary-foreground: #041459;
+  --muted: #F0F3FE;
+  /* Softer navy */
+  --muted-foreground: #5A6785;
+  --accent: #D6E0FD;
+  --accent-foreground: #041459;
+  /* Destructive red */
+  --destructive: #EA2161;
+  --border: #E2E6EB;
+  --input: #E2E6EB;
+  --ring: #305AF3;
+  /* TIAA chart colors */
+  --chart-1: #305AF3;
+  --chart-2: #00AD97;
+  --chart-3: #041459;
+  --chart-4: #7B9EFF;
+  --chart-5: #00D4B8;
+  --sidebar: #F0F3FE;
+  --sidebar-foreground: #041459;
+  --sidebar-primary: #305AF3;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #D6E0FD;
+  --sidebar-accent-foreground: #041459;
+  --sidebar-border: #E2E6EB;
+  --sidebar-ring: #305AF3;
+}
+
+.dark {
+  /* TIAA Navy */
+  --background: #041459;
+  --foreground: #F0F3FE;
+  --card: #0A1F6B;
+  --card-foreground: #F0F3FE;
+  --popover: #0A1F6B;
+  --popover-foreground: #F0F3FE;
+  /* TIAA Blue (lighter for dark bg) */
+  --primary: #5B7FF5;
+  --primary-foreground: #FFFFFF;
+  --secondary: #0D2580;
+  --secondary-foreground: #F0F3FE;
+  --muted: #0D2580;
+  --muted-foreground: #9AA5B4;
+  --accent: #162D90;
+  --accent-foreground: #F0F3FE;
+  --destructive: #EA2161;
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.15);
+  --ring: #5B7FF5;
+  --chart-1: #5B7FF5;
+  --chart-2: #00D4B8;
+  --chart-3: #7B9EFF;
+  --chart-4: #00AD97;
+  --chart-5: #A3C0FF;
+  --sidebar: #0A1F6B;
+  --sidebar-foreground: #F0F3FE;
+  --sidebar-primary: #5B7FF5;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #0D2580;
+  --sidebar-accent-foreground: #F0F3FE;
+  --sidebar-border: rgba(255, 255, 255, 0.1);
+  --sidebar-ring: #5B7FF5;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
